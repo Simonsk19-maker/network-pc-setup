@@ -1,0 +1,6 @@
+# computers.txt  -  one PC name (or IP) per line. Lines starting with # are ignored.
+# Example:
+# RECEPTION-PC
+# OFFICE-01
+# OFFICE-02
+# 192.168.1.50
