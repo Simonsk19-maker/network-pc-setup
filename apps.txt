@@ -1,0 +1,14 @@
+# apps.txt  -  one winget App ID per line. Lines starting with # are ignored.
+# Find IDs with:  winget search <name>
+# Edit this list to suit. These are common, safe business apps:
+
+Google.Chrome
+Mozilla.Firefox
+7zip.7zip
+Adobe.Acrobat.Reader.64-bit
+VideoLAN.VLC
+Microsoft.PowerToys
+Notepad++.Notepad++
+# Zoom.Zoom
+# Microsoft.Teams
+# TeamViewer.TeamViewer
